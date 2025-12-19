@@ -1,0 +1,10 @@
+marvin:
+  ##
+  # Extension specific configuration.
+  ##
+  mde:
+    packages:
+      default:
+        phpcs:
+          # @todo Use this config.
+          enabled: true

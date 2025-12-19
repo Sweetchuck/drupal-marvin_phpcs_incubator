@@ -16,6 +16,9 @@ use Symfony\Component\Console\Completion\CompletionInput;
 use Symfony\Component\Console\Completion\CompletionSuggestions;
 use Symfony\Component\Console\Input\InputInterface;
 
+/**
+ * @deprecated
+ */
 class PhpcsCommands extends PhpcsCommandsBase {
 
   use CommandsBaseTrait;

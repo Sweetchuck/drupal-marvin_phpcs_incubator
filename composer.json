@@ -28,18 +28,21 @@
         },
         "sort-packages": true
     },
+    "conflict": {
+        "drupal/marvin_phpcs_product": "*"
+    },
     "require": {
-        "php": ">=8.3",
+        "php": ">=8.4",
         "ext-dom": "*",
         "consolidation/robo": "^5.0",
-        "drupal/marvin": "4.x-dev",
-        "drupal/marvin_incubator": "4.x-dev",
-        "drupal/marvin_phpcs": "3.x-dev",
+        "drupal/marvin": "11.3.x-dev",
+        "drupal/marvin_incubator": "11.3.x-dev",
+        "drupal/marvin_phpcs": "11.3.x-dev",
         "sweetchuck/robo-phpcs": "4.x-dev"
     },
     "require-dev": {
         "behat/mink-goutte-driver": "^1.2",
-        "drush/drush": "^13.0",
+        "drush/drush": "^13.7",
         "mikey179/vfsstream": "^1.6",
         "phpspec/prophecy-phpunit": "^2.0",
         "phpunit/phpunit": "^10.0",
@@ -47,7 +50,7 @@
         "weitzman/drupal-test-traits": "dev-master#b902b579a99393dabd7eaad4f0041c9da7e29152"
     },
     "suggest": {
-        "drush/drush": "^13.0"
+        "drush/drush": "^13.7"
     },
     "autoload": {
         "psr-4": {
@@ -57,10 +60,7 @@
     },
     "autoload-dev": {
         "psr-4": {
-            "Drupal\\Tests\\marvin_phpcs_incubator\\": "tests/src/",
-            "Drupal\\Tests\\": "tests/fixtures/project_01/docroot/core/tests/Drupal/Tests/",
-            "Drupal\\TestTools\\": "tests/fixtures/project_01/docroot/core/tests/Drupal/TestTools/",
-            "Drupal\\KernelTests\\": "tests/fixtures/project_01/docroot/core/tests/Drupal/KernelTests"
+            "Drupal\\Tests\\marvin_phpcs_incubator\\": "tests/src/"
         }
     },
     "extra": {
